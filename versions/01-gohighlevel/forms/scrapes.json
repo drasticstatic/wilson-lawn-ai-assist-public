@@ -1,0 +1,68 @@
+{
+ "date": "2026-11-16",
+ "tool": "Firecrawl scrape (waitFor 5000 ms, maxAge 0, onlyMainContent false)",
+ "note": "creditsUsed is what each scrape reported; the account ledger charged 6 per scrape with browser actions and 1 without.",
+ "runs": [
+  {
+   "run": "consultation page: markdown, rawHtml, full-page screenshot, collector",
+   "url": "https://sites.leadconnectorhq.com/preview/Ov2TqKmggMorOdCs46Ab",
+   "statusCode": 200,
+   "scrapeId": "01a1e5b3-e26f-716b-b56a-b33ec25b4620",
+   "creditsUsed": 1,
+   "proxyUsed": "basic",
+   "contentType": "text/html;charset=utf-8",
+   "timezone": "America/New_York",
+   "robots": [
+    "noindex",
+    "noindex, nofollow"
+   ]
+  },
+  {
+   "run": "home page: markdown, rawHtml, screenshot, collector before and after opening the chat launcher",
+   "url": "https://sites.leadconnectorhq.com/preview/4eNJavgKGMm6OpZoVw7k",
+   "statusCode": 200,
+   "scrapeId": "01a1e5b5-b00c-711f-b987-ade7423de0d7",
+   "creditsUsed": 1,
+   "proxyUsed": "basic",
+   "contentType": "text/html;charset=utf-8",
+   "timezone": "America/New_York",
+   "robots": "noindex",
+   "title": "Wilson's Lawn Maintenance"
+  },
+  {
+   "run": "home page: chat launcher, 'Chat via SMS/Email', collector, screenshot",
+   "url": "https://sites.leadconnectorhq.com/preview/4eNJavgKGMm6OpZoVw7k",
+   "statusCode": 200,
+   "scrapeId": "01a1e5b7-3a9e-766d-84e7-716331aeca47",
+   "creditsUsed": 1,
+   "proxyUsed": "basic",
+   "contentType": "text/html;charset=utf-8",
+   "timezone": "America/New_York",
+   "robots": "noindex",
+   "title": "Wilson's Lawn Maintenance"
+  },
+  {
+   "run": "home page: chat launcher, 'Chat via Live Chat', collector, screenshot",
+   "url": "https://sites.leadconnectorhq.com/preview/4eNJavgKGMm6OpZoVw7k",
+   "statusCode": 200,
+   "scrapeId": "01a1e5b8-73cb-7678-8261-c8473da5d54f",
+   "creditsUsed": 1,
+   "proxyUsed": "basic",
+   "contentType": "text/html;charset=utf-8",
+   "timezone": "America/New_York",
+   "robots": "noindex",
+   "title": "Wilson's Lawn Maintenance"
+  },
+  {
+   "run": "thank-you page: markdown, rawHtml (no browser actions)",
+   "url": "https://sites.leadconnectorhq.com/preview/2jTYIxzxthn0cjcBAGil",
+   "statusCode": 200,
+   "scrapeId": "01a1e5ba-6168-73ae-ba41-eb4ad6277215",
+   "creditsUsed": 1,
+   "proxyUsed": "basic",
+   "contentType": "text/html;charset=utf-8",
+   "timezone": "America/New_York",
+   "robots": "noindex"
+  }
+ ]
+}
