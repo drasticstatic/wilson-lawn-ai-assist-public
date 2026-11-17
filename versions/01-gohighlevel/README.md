@@ -7,7 +7,7 @@
 - **What:** the original Wilson's Lawn Maintenance website, built on GoHighLevel in 2024, copied here page by page so the next site can be built from it rather than from memory.
 - **Source:** <https://app.gohighlevel.com/v2/preview/4eNJavgKGMm6OpZoVw7k> (redirects to `sites.leadconnectorhq.com/preview/<id>`).
 - **When:** 2026-11-04, by `scripts/capture-ghl.sh --images --scan` (a plain HTTPS fetch; the preview is server-rendered). The exact hashes are in [`CAPTURE.md`](./CAPTURE.md).
-- **Read first:** `pages/<id>.txt` is each page as a visitor reads it; `pages/<id>.html` is the page exactly as served; `assets/ghl/` holds 29 of the 30 pictures; [`forms/`](./forms/README.md) holds the forms as a browser draws them (2026-11-16).
+- **Read first:** `pages/<id>.txt` is each page as a visitor reads it; `pages/<id>.html` is the page exactly as served; `assets/ghl/` holds 29 of the 30 pictures; [`forms/`](./forms/README.md) holds the forms as a browser draws them (2026-11-16); [`stills/`](./stills/CAPTURES.md) holds full-page screenshots, PDF printouts and a GIF of the hero slider, to compare the look later (2026-11-16).
 
 ## <img src="../../assets/icons/file-text.svg" width="24" height="24" alt=""> What was captured
 
