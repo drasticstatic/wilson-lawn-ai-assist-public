@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useConversation } from '@11labs/react';
+import { ConversationProvider, useConversation } from '@elevenlabs/react';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -7,7 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Phone, PhoneCall, PhoneOff, Mic, MicOff, Settings } from 'lucide-react';
 import { useToast } from "@/hooks/use-toast";
 
-const VoiceAgent = () => {
+const VoiceAgentPanel = () => {
   const [apiKey, setApiKey] = useState('');
   const [agentId, setAgentId] = useState('');
   const [isSetup, setIsSetup] = useState(false);
@@ -342,5 +342,12 @@ Remember: Be conversational, helpful, and always aim to collect lead information
     </div>
   );
 };
+
+// @elevenlabs/react 1.x: useConversation must be used inside a ConversationProvider.
+const VoiceAgent = () => (
+  <ConversationProvider>
+    <VoiceAgentPanel />
+  </ConversationProvider>
+);
 
 export default VoiceAgent;
